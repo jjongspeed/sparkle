@@ -148,28 +148,28 @@
       "#FF89CB"
     ],
     "HEADER_PRIMARY": [
-      "#FFFFFF"
+      "#FF79C4"
     ],
     "INTERACTIVE_NORMAL": [
-      "#FFFFFF"
+      "#FF79C4"
     ],
     "INTERACTIVE_TEXT_DEFAULT": [
-      "#FFFFFF"
+      "#FF79C4"
     ],
     "REDESIGN_CHANNEL_NAME_TEXT": [
-      "#FFFFFF"
+      "#FF79C4"
     ],
     "TEXT_DEFAULT": [
-      "#FFFFFF"
+      "#FF79C4"
     ],
     "TEXT_NORMAL": [
-      "#FFFFFF"
+      "#FF79C4"
     ],
     "TEXT_PRIMARY": [
-      "#FFFFFF"
+      "#FF79C4"
     ],
     "TEXT_STRONG": [
-      "#FFFFFF"
+      "#FF79C4"
     ],
     "ANDROID_RIPPLE": [
       "#5b2a82"
@@ -287,15 +287,15 @@
     "PRIMARY_DARK_600": "#FF89CB",
     "PRIMARY_DARK_630": "#FF89CB",
     "PRIMARY_DARK_660": "#FF89CB",
-    "BRAND_730": "#FFFFFF",
-    "PLUM_1": "#FFFFFF",
-    "PLUM_4": "#FFFFFF",
-    "PLUM_6": "#FFFFFF",
-    "PRIMARY_100": "#FFFFFF",
-    "PRIMARY_200": "#FFFFFF",
-    "PRIMARY_330": "#FFFFFF",
-    "PRIMARY_DARK_200": "#FFFFFF",
-    "WHITE_500": "#FFFFFF",
+    "BRAND_730": "#FF79C4",
+    "PLUM_1": "#FF79C4",
+    "PLUM_4": "#FF79C4",
+    "PLUM_6": "#FF79C4",
+    "PRIMARY_100": "#FF79C4",
+    "PRIMARY_200": "#FF79C4",
+    "PRIMARY_330": "#FF79C4",
+    "PRIMARY_DARK_200": "#FF79C4",
+    "WHITE_500": "#FF79C4",
     "BLACK_500": "#000000b2",
     "PLUM_18": "#E9DFF0",
     "PRIMARY_645": "#E9DFF0",
